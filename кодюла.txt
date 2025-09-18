@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2025-09-18 12:00">
+  <shop>
+    <name>Звук Сердца</name>
+    <company>Персональные песни на заказ</company>
+    <url>https://zvukserdca.ru</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Услуги</category>
+    </categories>
+    <offers>
+      <offer id="1" available="true">
+        <name>Песня на заказ 🎵 лучший подарок</name>
+        <categoryId>1</categoryId>
+        <price>1990</price>
+        <currencyId>RUR</currencyId>
+        <picture>https://i.ibb.co/0cM9mBd/song1.jpg</picture>
+        <delivery>false</delivery>
+        <description>
+          Создадим уникальную песню по вашей истории: свадьба, юбилей, день рождения, признание в любви. Бесплатное демо!
+        </description>
+        <param name="Город">Москва</param>
+      </offer>
+      <offer id="2" available="true">
+        <name>Персональная песня для свадьбы 💍</name>
+        <categoryId>1</categoryId>
+        <price>2990</price>
+        <currencyId>RUR</currencyId>
+        <picture>https://i.ibb.co/7kZfQ6V/song2.jpg</picture>
+        <delivery>false</delivery>
+        <description>
+          Идеальный свадебный подарок — песня, созданная по вашей истории. Трогательные слова и красивая музыка.
+        </description>
+        <param name="Город">Санкт-Петербург</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
